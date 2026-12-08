@@ -16,7 +16,6 @@
 	icon_state = "red2"
 	ambience = AMBIENCE_MURIKICAVE
 	base_turf = /turf/simulated/mineral/floor/vacuum
-	flags = AREA_BLOCK_GHOST_SIGHT
 	ambience = AMBIENCE_SPACE
 
 
@@ -208,6 +207,13 @@ EXTERIOR_AREA_BEHAVIOR(/area/offworld/orbital/exterior/emitter_cooling)
 //-----------------------------------------------------------------------
 // Orbital : Airlocks and docking
 
+/area/offworld/orbital/station/north_civ_airlock
+	name = "\improper Orbital North Civilian Airlock"
+	icon_state = "shuttle2"
+	sound_env = SMALL_ENCLOSED
+	ambience = AMBIENCE_GENERIC
+	holomap_color = HOLOMAP_AREACOLOR_ENGINEERING
+
 /area/offworld/orbital/station/port_airlock
 	name = "\improper Orbital Port Airlock"
 	icon_state = "shuttle2"
@@ -375,6 +381,24 @@ EXTERIOR_AREA_BEHAVIOR(/area/offworld/orbital/exterior/emitter_cooling)
 	icon_state = "shuttle2"
 	sound_env = LARGE_ENCLOSED
 	ambience = AMBIENCE_SUBSTATION
+	holomap_color = HOLOMAP_AREACOLOR_ENGINEERING
+
+//
+//-----------------------------------------------------------------------
+// Orbital : Gravgen
+
+/area/offworld/orbital/station/grav_gen_entry
+	name = "\improper Orbital gravity generator access"
+	icon_state = "LP"
+	sound_env = SMALL_ENCLOSED
+	ambience = AMBIENCE_ENGINEERING
+	holomap_color = HOLOMAP_AREACOLOR_ENGINEERING
+
+/area/offworld/orbital/station/grav_gen
+	name = "\improper Orbital gravity generator"
+	icon_state = "toxtest"
+	sound_env = LARGE_ENCLOSED
+	ambience = AMBIENCE_ENGINEERING
 	holomap_color = HOLOMAP_AREACOLOR_ENGINEERING
 
 //

@@ -172,7 +172,7 @@
   - bugfix: Phoron Thrower (Antag weapon) now does proper burn damage per submunition.
   Guti:
   - bugfix: fixed the "nothing" holiday happening
-2026-10-28:
+2026-10-25:
   CHOMPStation2StaffMirrorBot:
   - bugfix: fixed the left arm tattoo being off 1 pixel.
   - bugfix: runtime in robot sleeper when there is no patient
@@ -187,3 +187,6 @@
   Will:
   - bugfix: AI shell will not get disconnected on a valid AI z level when entering
       some objects
+2026-10-28:
+  Will:
+  - bugfix: Hose connectors do not run process while not in use

@@ -77,7 +77,7 @@ ADMIN_VERB_AND_CONTEXT_MENU(creepyradiomessage, R_EVENT, "Creepy Radio Message",
 	var/speak_verb = tgui_input_text(user, "The verb used to describe what is being says, ex: says, states, whispers, roars, screams.", "Say Verb","Says", MAX_NAME_LEN)
 	if(!speak_verb)
 		return
-	var/message = tgui_input_text(user, "The contents of the message. Can include language keys.", "Say Message","", MAX_NAME_LEN, encode = FALSE)
+	var/message = tgui_input_text(user, "The contents of the message. Can include language keys.", "Say Message","", MAX_MESSAGE_LEN, encode = FALSE)
 	if(!message)
 		return
 	var/list/message_pieces = current.parse_languages(message)
@@ -93,3 +93,9 @@ ADMIN_VERB_AND_CONTEXT_MENU(creepyradiomessage, R_EVENT, "Creepy Radio Message",
 
 	// We don't need the rest of saycode. So we also need to log what was said as well.
 	current.log_talk(message, LOG_SAY, color="#c0c0c0")
+
+GLOBAL_VAR_INIT(outpost_bsa_disabled, FALSE)
+
+ADMIN_VERB(toggle_bsa_use, R_EVENT, "Toggle BSA", "Toggles the ability to use BSA tools.", ADMIN_CATEGORY_EVENTS)
+	GLOB.outpost_bsa_disabled = !GLOB.outpost_bsa_disabled
+	to_chat(user, span_danger("BSA is now [GLOB.outpost_bsa_disabled ? "DISABLED" : "ENABLED"]."))
